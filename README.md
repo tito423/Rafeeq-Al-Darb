@@ -1,7 +1,5 @@
 # رفيق الدرب — Rafeeq Al-Darb
 
-هذا المستودع للتحميل فقط: آخر نسخة من التطبيق (APK لأندرويد 7 فما فوق) في
-[صفحة الإصدارات](https://github.com/tito423/Rafeeq-Al-Darb/releases/latest).
+تنزيل إصدار أندرويد من GitHub متوقف مؤقتًا إلى حين اكتمال تحديث التطبيق.
 
-This repository only hosts downloads: get the latest Android APK (Android 7+)
-from the [latest release](https://github.com/tito423/Rafeeq-Al-Darb/releases/latest).
+Downloads for the GitHub Android edition are temporarily paused while the app is being updated.
